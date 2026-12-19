@@ -11,6 +11,13 @@
     <Grid Background="#FFE8E100">
         <Label x:Name="time" Content="00:00:00" HorizontalAlignment="Center" Margin="299, 95, 299, 242.6" VerticalAlignment="Top" Foreground="White" FontSize="48"/>
         <Button x:Name="start" Click="StartStopwatch" Content="Начать" HorizontalAlignment="Center" Margin="280,312,402.4,72.6" VerticalAlignment="Center" Background="White" Foreground="#FFE8E100" Width="100" Height="25"/>
-        <Button Content="Интервал" HorizontalAlignment="Center" Margin="410,312,272,72.6" VerticalAlignment="Center" Background="White" Foreground="#FFE8E100" Width="100" Height="25"/>
+        <Button x:Name="interval" Click="IntervalStopwatch" Content="Интервал" HorizontalAlignment="Center" Margin="410,312,272,72.6" VerticalAlignment="Center" Background="White" Foreground="#FFE8E100" Width="100" Height="25"/>
+        <ListView Background="#FFE8E100" Margin="582,0,0,0" Name="listview">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn/>
+                </GridView>
+            </ListView.View>
+        </ListView>
     </Grid>
 </Page>

@@ -68,5 +68,10 @@ namespace TimeLord_Lyskova.Pages
                 start.Content = "Начать";
             }
         }
+
+        private void IntervalStopwatch(object sender, RoutedEventArgs e)
+        {
+            
+        }
     }
 }
